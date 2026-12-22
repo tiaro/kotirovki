@@ -1,0 +1,14 @@
+{
+  "BTCUSDT": {
+    "symbol": "BTCUSDT",
+    "price": "45452.10000000"
+  },
+  "ETHUSDT": {
+    "symbol": "ETHUSDT",
+    "price": "1469.61000000"
+  },
+  "SOLUSDT": {
+    "symbol": "SOLUSDT",
+    "price": "57.56000000"
+  }
+}
